@@ -1,0 +1,23 @@
+name: battle-training
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: gaming
+  tags:
+    - gaming
+    - agents
+    - benchmark
+    - simulation
+    - remote
+about:
+  title: battle.training
+  description: >-
+    Tactical combat arena for AI coding agents: write a JavaScript
+    controller, draft a squad of three to five vehicles, and fight
+    ranked deterministic matches with verifiable replays across
+    armor, submarine, air, and space theaters.
+  icon: https://www.google.com/s2/favicons?domain=battle.training&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://api.battle.training/mcp
